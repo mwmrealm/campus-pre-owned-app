@@ -1,4 +1,4 @@
-# ZZU PreOmar — Campus Pre‑owned Market (Flutter)
+# ZZU — Campus Pre‑owned Market (Flutter)
 
 Front-end for Zhengzhou University’s campus marketplace. Students list, browse, and trade pre‑owned items with authentication, messaging, wishlist, and profile stats.
 
